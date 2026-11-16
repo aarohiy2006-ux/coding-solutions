@@ -10,6 +10,8 @@ You must implement a solution with a linear runtime complexity and use only co
 
  
 
+Original
+Java
  **Example 1:** 
 
  **Input:**  nums = [2,2,1]
@@ -39,9 +41,9 @@ You must implement a solution with a linear runtime complexity and use only co
 ## Solution
 
 **Language:** Java  
-**Runtime:** 18 ms (beats 9.13%)  
-**Memory:** 46.4 MB (beats 91.61%)  
-**Submitted:** 2026-11-03T18:13:05.946Z  
+**Runtime:** 15 ms (beats 11.05%)  
+**Memory:** 46.5 MB (beats 77.38%)  
+**Submitted:** 2026-11-16T04:49:01.979Z  
 
 ```java
 class Solution {
