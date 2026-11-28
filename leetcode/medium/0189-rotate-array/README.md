@@ -8,6 +8,8 @@ Given an integer array `nums`, rotate the array to the right by `k` steps, where
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -49,37 +51,31 @@ rotate 2 steps to the right: [3,99,-1,-100]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 5 ms (beats 60.29%)  
-**Memory:** 268.3 MB (beats 76.85%)  
-**Submitted:** 2026-11-06T06:48:37.789Z  
+**Runtime:** 5 ms (beats 78.70%)  
+**Memory:** 268.2 MB (beats 74.79%)  
+**Submitted:** 2026-11-28T15:03:56.377Z  
 
 ```java
 class Solution {
     public void rotate(int[] nums, int k) {
      int n=nums.length;
-     
      if(n==0){
         return;
      }
      k=k%n;
+     reverse(nums,0,n-1);
+     reverse(nums,0,k-1);
+     reverse(nums,k,n-1);
 
-reverse(nums,0,n-1);
-reverse(nums,0,k-1);
-reverse(nums,k,n-1);
-    }
-
-public void reverse(int[] nums,int left, int right){
-    
-     while(left < right){
+}
+public void reverse(int[] nums,int left,int right){
+    while(left<right){
         int temp=nums[left];
         nums[left]=nums[right];
         nums[right]=temp;
-       
         left++;
         right--;
-
-     
-     }
+    }
 }
 }
      
