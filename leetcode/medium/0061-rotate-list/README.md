@@ -36,8 +36,8 @@ Output: [2,0,1]
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 43.6 MB (beats 90.54%)  
-**Submitted:** 2026-11-30T17:18:34.236Z  
+**Memory:** 43.4 MB (beats 94.18%)  
+**Submitted:** 2026-12-09T17:16:48.313Z  
 
 ```java
 /**
@@ -71,11 +71,11 @@ class Solution {
 
         temp.next = head;
 
-        int nitemp = n - k;
+        
 
         ListNode newtemp = head;
 
-        for(int i = 0; i < nitemp - 1; i++) {
+        for(int i = 0; i < n-k-1; i++) {
             newtemp = newtemp.next;
         }
 
