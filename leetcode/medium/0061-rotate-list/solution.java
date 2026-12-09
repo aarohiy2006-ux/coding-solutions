@@ -29,11 +29,11 @@ class Solution {
 
         temp.next = head;
 
-        int nitemp = n - k;
+        
 
         ListNode newtemp = head;
 
-        for(int i = 0; i < nitemp - 1; i++) {
+        for(int i = 0; i < n-k-1; i++) {
             newtemp = newtemp.next;
         }
 
