@@ -35,8 +35,8 @@ Output: [1,null,5,null,7]
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 42.8 MB (beats 11.36%)  
-**Submitted:** 2026-12-14T17:30:32.320Z  
+**Memory:** 42.7 MB (beats 11.45%)  
+**Submitted:** 2026-12-15T18:52:40.464Z  
 
 ```java
 /**
